@@ -1,0 +1,32 @@
+# Secretos y credenciales (NUNCA se versionan)
+.env
+**/.env
+edge-telemetry/mosquitto/config/passwd
+
+# Logs (conserva la carpeta, ignora el contenido)
+edge-telemetry/logs/*
+!edge-telemetry/logs/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# FPGA / Quartus (artefactos generados)
+fpga/**/db/
+fpga/**/incremental_db/
+fpga/**/output_files/
+fpga/**/simulation/
+*.qws
+*.rpt
+*.pof
+*.sof
+*.jdi
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Documentos privados de estudio/razonamiento (NO publicar)
+docs/
